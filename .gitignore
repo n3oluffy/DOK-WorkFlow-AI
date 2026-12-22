@@ -1,0 +1,34 @@
+# Python virtual environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+*.py[cod]
+
+# Local environment files; keep the safe template trackable
+.env
+.env.*
+!.env.example
+
+# Local application data, uploads, and SQLite files
+instance/
+uploads/
+*.db
+*.db*
+*.sqlite
+*.sqlite*
+
+# Common secret and local log files
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+*.log
+.DS_Store
